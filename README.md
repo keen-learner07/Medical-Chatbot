@@ -1,14 +1,12 @@
 🩺 MedicoBot — AI Medical Chat Assistant
 
-MedicoBot is an AI-powered chatbot designed to answer medical questions using curated knowledge from the Gale Encyclopedia of Medicine. It leverages LangChain, Groq’s Llama 3.1 model, and FAISS-based semantic retrieval to provide accurate, context-grounded responses.
+MedicoBot is an AI-powered chatbot designed to answer medical questions using curated knowledge from the Gale Encyclopedia of Medicine. It leverages LangChain, Groq API for LLM reference and FAISS-based semantic retrieval to provide accurate, context-grounded responses.
 
 🚀 Features
 
    Conversational medical Q&A interface built with Streamlit
 
    Context-aware retrieval using FAISS
-
-   Powered by Groq Llama 3.1 and HuggingFace embeddings
 
    Provides answers strictly from the Gale Encyclopedia of Medicine
 
@@ -17,7 +15,7 @@ MedicoBot is an AI-powered chatbot designed to answer medical questions using cu
 
 LangChain — Retrieval-Augmented Generation (RAG)
 
-Groq API — LLM inference (Llama 3.1 8B Instant)
+Groq API — LLM inference (openai/gpt-oss-20b)
 
 HuggingFace — Sentence embeddings (all-MiniLM-L6-v2)
 
