@@ -13,15 +13,15 @@ MedicoBot is an AI-powered chatbot designed to answer medical questions using cu
 
 🧩 Tech Stack
 
-LangChain — Retrieval-Augmented Generation (RAG)
+LangChain - Retrieval-Augmented Generation (RAG)
 
-Groq API — LLM inference (openai/gpt-oss-20b)
+Groq API - LLM inference (openai/gpt-oss-20b)
 
-HuggingFace — Sentence embeddings (all-MiniLM-L6-v2)
+HuggingFace - Sentence embeddings (all-MiniLM-L6-v2)
 
-FAISS — Vector similarity search
+FAISS - Vector similarity search
 
-Streamlit — Interactive web UI
+Streamlit - Interactive web UI
 
 🧠 Note
 
